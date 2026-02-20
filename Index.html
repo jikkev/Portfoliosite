@@ -1,0 +1,159 @@
+﻿<!DOCTYPE html>
+<html lang="nl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio Jona Woning</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+
+<body>
+<main class="container">
+
+    <!-- Profielkaart -->
+    <section class="card" aria-labelledby="profile-title">
+
+        <img src="profielfotoJona.jpg" alt="Portretfoto van Jona Woning" class="avatar">
+
+        <div class="card-content">
+            <h1 id="profile-title">Jona Woning</h1>
+
+            <p class="bio">
+                Passionate software developer with expertise in full-stack development, creating innovative solutions and bringing ideas to life through clean, efficient code.
+            </p>
+
+            <div class="actions">
+                <!-- Contact Me button -->
+                <button class="btn" id="openPopup">
+                    <i class="fa-regular fa-envelope"></i> Contact Me
+                </button>
+
+                <!-- Social icons -->
+                <div class="social">
+                    <a href="https://www.linkedin.com/in/jonawoning/" target="_blank" class="icon">
+                        <img src="linkedin.svg" alt="LinkedIn">
+                    </a>
+
+                    <a href="https://www.instagram.com/jonawoning/" target="_blank" class="icon">
+                        <img src="instagram.svg" alt="Instagram">
+                    </a>
+                </div>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Werkervaring -->
+    <section aria-labelledby="work-title">
+        <h2 id="work-title">Work Experience</h2>
+        <article>
+            <div class="progress-card">
+                <p>Verkoopmedewerker</p>
+                <p class="subtekst">Esso</p>
+                <p class="percentage">80%</p>
+                <progress value="80" max="100">80%</progress>
+            </div>
+        </article>
+        <article>
+            <div class="progress-card">
+                <p>Software Developer</p>
+                <p class="subtekst">Wilje Online</p>
+                <p class="percentage">100%</p>
+                <progress value="100" max="100">100%</progress>
+            </div>
+        </article>
+        <article>
+            <div class="progress-card">
+                <p>Software Devolper</p>
+                <p class="subtekst">Zakelijk bereikbaar</p>
+                <p class="percentage">100%</p>
+                <progress value="100" max="100">100%</progress>
+            </div>
+        </article>
+        <article>
+            <div class="progress-card">
+                <p>Magazijnmedewerker</p>
+                <p class="subtekst">Vloerloods.nl</p>
+                <p class="percentage">100%</p>
+                <progress value="100" max="100">100%</progress>
+            </div>
+        </article>
+        <article>
+            <div class="progress-card">
+                <p>medewerker callcenter</p>
+                <p class="subtekst">christal</p>
+                <p class="percentage">100%</p>
+                <progress value="100" max="100">100%</progress>
+            </div>
+        </article>
+        <article>
+            <div class="progress-card">
+                <p >Voorraadmedewerker</p>
+                <p class="subtekst">albert heijn</p>
+                <p class="percentage">100%</p>
+                <progress value="100" max="100">100%</progress>
+            </div>
+        </article>
+    </section>
+    <!-- Schoolervaring -->
+    <section aria-labelledby="school-title">
+        <h2 id="work-title">Education</h2>
+        <article>
+            <div class="progress-card">
+                <p>Bachelor software engineer</p>
+                <p class="subtekst">Windesheim</p>
+                <p class="percentage">37.5%</p>
+                <progress value="37.5" max="100">37.5%</progress>
+            </div>
+        </article>
+        <article>
+            <div class="progress-card">
+                <p>Computer Software Engineer</p>
+                <p class="subtekst">Deltion College</p>
+                <p class="percentage">100%</p>
+                <progress value="100" max="100">100%</progress>
+            </div>
+        </article>
+    </section>
+
+
+</main>
+
+<!-- Contact Popup -->
+<div class="popup-overlay" id="contactPopup">
+    <div class="popup">
+        <button class="close-btn" id="closePopup">&times;</button>
+        <h3>Contact Information</h3>
+        <p>Feel free to reach out via email</p>
+
+        <a href="mailto:jona.woning@example.com" class="email-box">
+            <i class="fa-regular fa-envelope"></i>
+            jona.woning@example.com
+        </a>
+    </div>
+</div>
+
+<script>
+    const openBtn = document.getElementById("openPopup");
+    const popup = document.getElementById("contactPopup");
+    const closeBtn = document.getElementById("closePopup");
+
+    openBtn.addEventListener("click", () => {
+        popup.style.display = "flex";
+    });
+
+    closeBtn.addEventListener("click", () => {
+        popup.style.display = "none";
+    });
+
+    popup.addEventListener("click", (e) => {
+        if (e.target === popup) {
+            popup.style.display = "none";
+        }
+    });
+</script>
+
+</body>
+</html>
